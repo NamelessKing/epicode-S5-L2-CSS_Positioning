@@ -510,20 +510,23 @@ footer a {
 }
 
 
-.underline {
-  position: relative; 
-  display: inline-block; 
+.underline{
+  position: relative;
+  display: inline-block;      
+  padding-inline: .06em;      
+  margin-inline: -.06em;     
 }
 
-.underline::after {
-  content: "";
+.underline::after{
+  content:"";
   position: absolute;
   left: 0;
-  bottom: 0;
-  width: 100%;
-  height: 8px; 
-  background: url("../img/underline.svg") no-repeat center bottom;
-  background-size: contain;
-  pointer-events: none; 
+  right: 0;                   
+  bottom: -.05em;             
+  height: .28em;              
+  background: url("../img/underline.svg") no-repeat left bottom;
+  background-size: 100% 100%; 
+  pointer-events: none;
 }
+
 
